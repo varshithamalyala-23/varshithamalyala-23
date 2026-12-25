@@ -14,9 +14,8 @@
 
 Hey! I'm **Varshitha Reddy**, a B.Tech Computer Science student interested in programming, problem-solving, and building practical projects.
 
-- 💻 Practicing Data Structures and Algorithms in C++.
-- ☕ Learning Java and object-oriented programming.
-- 🐍 Exploring Python and MySQL.
+- 💻 Practicing Data Structures and Algorithms in C++ and java.
+- 📈Learning full stack development.
 - 🛠️ Working on academic projects and strengthening my fundamentals.
 - 🚀 Interested in hackathons and real-world problem-solving.
 
@@ -24,7 +23,7 @@ Hey! I'm **Varshitha Reddy**, a B.Tech Computer Science student interested in pr
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=cpp,python,java,mysql,git,github,vscode&theme=dark" alt="Technologies and tools"/>
+<img src="https://skillicons.dev/icons?i=cpp,,java,mysql,git,github,vscode&theme=dark" alt="Technologies and tools"/>
 
 </div>
 
@@ -46,10 +45,9 @@ A C++ practice project exploring vector operations using the Standard Template L
 
 [View repository](https://github.com/varshithamalyala-23/-Vector-Implementation-using-STL-)
 
-## `$ currently_building`
 
-- **Customer Purchase Pattern Analyzer** — a Python and MySQL course-end project focused on analyzing customer purchase data.
-- **Intelligent Code Reviewer** — a project idea exploring automated code review and useful developer feedback.
+
+
 
 These will be updated as development progresses.
 
