@@ -23,7 +23,7 @@ Hey! I'm **Varshitha Reddy**, a B.Tech Computer Science student interested in pr
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=cpp,,java,mysql,git,github,vscode&theme=dark" alt="Technologies and tools"/>
+<img src="https://skillicons.dev/icons?i=cpp,java,mysql,git,github,vscode&theme=dark" alt="Technologies and tools"/>
 
 </div>
 
@@ -37,19 +37,6 @@ A C++ project for managing hospital patient records and related workflows.
 
 [View repository](https://github.com/shasheesh-tech/Hospital-patient-Record-system)
 
-### Vector Implementation using STL
-
-A C++ practice project exploring vector operations using the Standard Template Library.
-
-**Tech:** C++ · STL
-
-[View repository](https://github.com/varshithamalyala-23/-Vector-Implementation-using-STL-)
-
-
-
-
-
-These will be updated as development progresses.
 
 ## `$ github_stats`
 
